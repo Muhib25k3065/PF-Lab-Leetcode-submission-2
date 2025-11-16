@@ -1,6 +1,6 @@
 # PF-Lab-Leetcode-submission-2
 
-## This contains the code for the following assignment leetcode questions: 
+## This contains the code for the following assigned leetcode questions: 
 
 https://leetcode.com/problems/move-zeroes
 
