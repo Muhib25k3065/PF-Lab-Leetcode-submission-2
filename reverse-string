@@ -1,0 +1,49 @@
+#include <stdio.h>
+#include <string.h>
+
+void reverse(char str[], int num);
+
+int main()
+{
+	int i, n;
+	
+	printf("Enter the length of the string you wish to enter: ");
+	scanf("%d", &n);
+	printf("\n");
+	
+	char str[n];
+	
+	while(1)
+	{
+		printf("Enter string: ");
+		scanf("%s", str);
+	
+		if ( strlen(str) < n || strlen(str) > n)
+		{
+			printf("String must be of the same length as you specified.\n");
+		}	else	{
+			break;
+		}
+	}
+		
+	printf("\nInput = %s", str);
+		
+	reverse(str, n);
+	
+	return 0;
+}
+
+void reverse(char str[], int num)
+{
+	int i;
+	char temp;
+	
+	for (i = 0; i < num/2; i++)
+	{
+		temp = str[i];
+		str[i] = str[num-i-1];
+		str[num-i-1] = temp;
+	}
+	
+	printf("\nOutput = %s", str);
+}
